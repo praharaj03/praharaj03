@@ -25,6 +25,22 @@ I'm a Computer Science and Engineering student interested in building useful sof
 
 ## Featured Projects
 
+<div align="center">
+
+<a href="https://meta-mart-sable.vercel.app/"><img src="./assets/project-01.svg" width="47%" alt="MetaMart — open live demo"/></a>
+<a href="https://pdrive-six.vercel.app/"><img src="./assets/project-02.svg" width="47%" alt="PDrive — open live demo"/></a>
+<a href="https://prepwise-tau-pearl.vercel.app/"><img src="./assets/project-03.svg" width="47%" alt="PrepWise — open live demo"/></a>
+<a href="https://praharaj-sheet.vercel.app/"><img src="./assets/project-04.svg" width="47%" alt="DSA Tracker — open live demo"/></a>
+<a href="https://hometheter.vercel.app/"><img src="./assets/project-05.svg" width="47%" alt="HomeTheater — open live demo"/></a>
+<a href="https://pitchify-one.vercel.app/"><img src="./assets/project-06.svg" width="47%" alt="Pitchify — open live demo"/></a>
+<a href="https://blog-praharaj25.vercel.app/"><img src="./assets/project-07.svg" width="47%" alt="Praharaj Blog — open live demo"/></a>
+<a href="https://vibora-sigma.vercel.app/"><img src="./assets/project-08.svg" width="47%" alt="Vibora — open live demo"/></a>
+
+</div>
+
+<details>
+<summary>Project descriptions and source code</summary>
+
 | Project | Overview | Links |
 |---|---|---|
 | **MetaMart** | Full-stack e-commerce platform with product discovery, cart, wishlist, Stripe checkout, inventory management and order tracking. | [Live demo](https://meta-mart-sable.vercel.app/) · [Source code](https://github.com/praharaj03/Meta-Mart) |
@@ -36,6 +52,8 @@ I'm a Computer Science and Engineering student interested in building useful sof
 | **Praharaj Blog** | Full-stack publishing platform with an admin editor, article discovery, comments, likes, reviews and SEO-friendly pages. | [Live demo](https://blog-praharaj25.vercel.app/) |
 | **Vibora** | Social media platform with personalized feeds, multimedia posts, profiles, follows, comments, likes, bookmarks and sharing. | [Live demo](https://vibora-sigma.vercel.app/) |
 
+</details>
+
 <details>
 <summary>Explore my repositories</summary>
 
@@ -44,6 +62,12 @@ I'm a Computer Science and Engineering student interested in building useful sof
 </details>
 
 ## Technical Skills
+
+<div align="center">
+
+<img src="./assets/core-toolkit.svg" width="95%" alt="Animated core development toolkit"/>
+
+</div>
 
 **Languages**  
 Java · JavaScript · TypeScript · C · HTML · CSS
