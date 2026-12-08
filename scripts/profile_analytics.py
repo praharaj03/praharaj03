@@ -58,7 +58,7 @@ parts = []
 def label(x,y,s,size=15,color="#c9d1d9",weight="400"):
     parts.append(f'<text x="{x}" y="{y}" font-size="{size}" fill="{color}" font-weight="{weight}">{escape(str(s))}</text>')
 def bar(x,y,width,fraction):
-    parts.append(f'<rect x="{x}" y="{y}" width="{width}" height="9" rx="4" fill="#21262d"/><rect x="{x}" y="{y}" width="{width*fraction:.2f}" height="9" rx="4" fill="#39d353"/>')
+    parts.append(f'<rect x="{x}" y="{y}" width="{width}" height="9" rx="4" fill="#21262d"/><rect x="{x}" y="{y}" width="{width*fraction:.2f}" height="9" rx="4" fill="#39d353" class="meter"/>')
 label(36,43,"GitHub Analytics",26,"#f0f6fc","700")
 label(36,69,f"{user} · {scope} · {datetime.now(timezone.utc):%Y-%m-%d} UTC",13,"#8b949e")
 metrics = [("Repositories",len(repos)),("Original",len(own)),("Forked",len(repos)-len(own)),("Stars",sum(r["stargazers_count"] for r in repos)),("Forks received",sum(r["forks_count"] for r in repos)),("Followers",u["followers"]),("Following",u["following"]),("Languages",len(langs))]
@@ -85,5 +85,5 @@ y+=50+25*len(primary)
 label(36,y,"Languages: GitHub Linguist bytes, not skill level. Technology counts: recognized root package.json dependencies.",12,"#8b949e")
 label(36,y+20,"Forks excluded from language and technology charts; nested manifests and non-JS frameworks are not detected.",12,"#8b949e")
 height=y+42
-svg=f'<svg xmlns="http://www.w3.org/2000/svg" width="940" height="{height}" viewBox="0 0 940 {height}"><rect width="940" height="{height}" rx="18" fill="#0d1117"/><g font-family="Arial,sans-serif">{"".join(parts)}</g></svg>'
+svg=f'<svg xmlns="http://www.w3.org/2000/svg" width="940" height="{height}" viewBox="0 0 940 {height}"><rect width="940" height="{height}" rx="18" fill="#0d1117"/><style>.meter{{transform-box:fill-box;transform-origin:left center;animation:grow 1.3s cubic-bezier(.2,.7,.3,1) both}}@keyframes grow{{from{{transform:scaleX(0)}}to{{transform:scaleX(1)}}}}@media(prefers-reduced-motion:reduce){{.meter{{animation:none}}}}</style><g font-family="Arial,sans-serif">{"".join(parts)}</g></svg>'
 Path("assets/github-analytics.svg").write_text(svg,encoding="utf-8")
