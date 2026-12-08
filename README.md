@@ -123,6 +123,6 @@ I'm interested in connecting with developers, learning from real-world projects,
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=0:087f5b,100:0d1117" width="100%" alt=""/>
 
-*Build thoughtfully. Learn continuously.*
+*Build thoughtfully. Learn continuously. Keep improving.*
 
 </div>
