@@ -77,14 +77,13 @@ for i,(name,n) in enumerate(tech_rows):
     y=265+i*28
     label(490,y,name,13); bar(650,y-10,160,n/max(1,len(own))); label(825,y,n,13)
 y=280+28*max(len(language_rows),len(tech_rows),1)
-label(36,y,"All repositories including forks · language bytes",17,"#f0f6fc","700")
-all_total=sum(all_langs.values())
-for i,(name,n) in enumerate(all_langs.most_common()):
+label(36,y,"Languages by primary repository language",17,"#f0f6fc","700")
+for i,(name,n) in enumerate(primary.most_common()):
     yy=y+30+i*25
-    label(36,yy,name,13); bar(180,yy-10,500,n/all_total); label(700,yy,f"{100*n/all_total:.2f}%",13)
-y+=50+25*len(all_langs)
+    label(36,yy,name,13); bar(180,yy-10,500,n/max(1,len(own))); label(700,yy,n,13)
+y+=50+25*len(primary)
 label(36,y,"Languages: GitHub Linguist bytes, not skill level. Technology counts: recognized root package.json dependencies.",12,"#8b949e")
-label(36,y+20,"Forks excluded from original-project and technology charts; nested manifests and non-JS frameworks are not detected.",12,"#8b949e")
+label(36,y+20,"Forks excluded from language and technology charts; nested manifests and non-JS frameworks are not detected.",12,"#8b949e")
 height=y+42
 svg=f'<svg xmlns="http://www.w3.org/2000/svg" width="940" height="{height}" viewBox="0 0 940 {height}"><rect width="940" height="{height}" rx="18" fill="#0d1117"/><g font-family="Arial,sans-serif">{"".join(parts)}</g></svg>'
 Path("assets/github-analytics.svg").write_text(svg,encoding="utf-8")
