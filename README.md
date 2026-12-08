@@ -5,6 +5,7 @@
 <a href="https://praharaj.devs.li/"><img src="https://img.shields.io/badge/Portfolio-Visit%20Website-0d1117?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
 <a href="https://www.linkedin.com/in/praharajabhisek"><img src="https://img.shields.io/badge/LinkedIn-Connect-0d1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn"/></a>
 <a href="mailto:abhisekpraharaj246@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20Me-0d1117?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email"/></a>
+<a href="https://buymeacoffee.com/praharaj03"><img src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-Support%20My%20Work-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=000000" alt="Buy Me a Coffee"/></a>
 
 </div>
 
@@ -110,6 +111,16 @@ Git · GitHub · Vercel · Clerk · Stripe
 </div>
 
 <div align="center"><img src="./assets/signal-divider.svg" width="95%" alt=""/></div>
+
+## Support My Work
+
+If you find my projects useful or enjoy what I build, you can support my work with a coffee. ☕
+
+<div align="center">
+
+<a href="https://buymeacoffee.com/praharaj03"><img src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-Support%20My%20Work-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=000000" alt="Buy Me a Coffee"/></a>
+
+</div>
 
 ## Contact
 
