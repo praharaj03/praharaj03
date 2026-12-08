@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=200&section=header&text=Abhisek%20Praharaj&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=Software%20Developer%20%7C%20Full-Stack%20Web%20%7C%20Java%20DSA&descSize=16&descAlignY=60&color=0:0d1117,100:087f5b" width="100%" alt="Abhisek Praharaj — Software Developer"/>
 
-<a href="https://praharajdev.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit%20Website-0d1117?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+<a href="https://praharaj.devs.li/"><img src="https://img.shields.io/badge/Portfolio-Visit%20Website-0d1117?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
 <a href="https://www.linkedin.com/in/praharajabhisek"><img src="https://img.shields.io/badge/LinkedIn-Connect-0d1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn"/></a>
 <a href="mailto:abhisekpraharaj246@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20Me-0d1117?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email"/></a>
 
@@ -15,7 +15,7 @@ I'm a Computer Science and Engineering student interested in building useful sof
 - **Currently focused on:** Java, data structures and algorithms, and full-stack development
 - **Building with:** React, Next.js, JavaScript, and backend APIs
 - **Interested in:** Software engineering, practical AI applications, and system design fundamentals
-- **Portfolio:** [praharajdev.vercel.app](https://praharajdev.vercel.app/)
+- **Portfolio:** [praharaj.devs.li](https://praharaj.devs.li/)
 
 ## Featured Projects
 
@@ -62,7 +62,7 @@ Git · GitHub · Vercel · Clerk · Stripe
 
 I'm interested in connecting with developers, learning from real-world projects, and exploring software engineering opportunities.
 
-- **Portfolio:** https://praharajdev.vercel.app/
+- **Portfolio:** https://praharaj.devs.li/
 - **LinkedIn:** https://www.linkedin.com/in/praharajabhisek
 - **Email:** abhisekpraharaj246@gmail.com
 
