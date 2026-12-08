@@ -8,6 +8,12 @@
 
 </div>
 
+<div align="center">
+
+<a href="https://praharaj.devs.li/"><img src="./assets/developer-terminal.svg" width="95%" alt="Animated developer terminal — visit portfolio"/></a>
+
+</div>
+
 ## About
 
 I'm a Computer Science and Engineering student interested in building useful software, full-stack web development, backend systems, and problem-solving with Java.
@@ -30,10 +36,17 @@ I'm a Computer Science and Engineering student interested in building useful sof
 | **Praharaj Blog** | Full-stack publishing platform with an admin editor, article discovery, comments, likes, reviews and SEO-friendly pages. | [Live demo](https://blog-praharaj25.vercel.app/) |
 | **Vibora** | Social media platform with personalized feeds, multimedia posts, profiles, follows, comments, likes, bookmarks and sharing. | [Live demo](https://vibora-sigma.vercel.app/) |
 
+<details>
+<summary>Explore my repositories</summary>
+
+[Browse all public repositories](https://github.com/praharaj03?tab=repositories) · [Visit portfolio](https://praharaj.devs.li/)
+
+</details>
+
 ## Technical Skills
 
 **Languages**  
-Java · JavaScript · C · HTML · CSS
+Java · JavaScript · TypeScript · C · HTML · CSS
 
 **Frontend**  
 React · Next.js · Tailwind CSS · Responsive UI
@@ -48,7 +61,7 @@ Git · GitHub · Vercel · Clerk · Stripe
 
 <div align="center">
 
-<img src="./assets/github-analytics.svg?v=7" width="95%" alt="GitHub activity analytics"/>
+<img src="./assets/github-analytics.svg?v=8" width="95%" alt="GitHub activity analytics"/>
 
 </div>
 
