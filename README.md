@@ -21,10 +21,14 @@ I'm a Computer Science and Engineering student interested in building useful sof
 
 | Project | Overview | Links |
 |---|---|---|
-| **Meta Mart** | Full-stack e-commerce application with product discovery, wishlist, cart, checkout, order tracking, authentication, and admin features. | [Live demo](https://meta-mart-sable.vercel.app/) · [Source code](https://github.com/praharaj03/Meta-Mart) |
-| **PDrive** | Web-based drive project focused on file management and a clean web experience. | [Live demo](https://pdrive-six.vercel.app/) |
-| **DSA Tracker** | A web-based tracker for organizing and monitoring data-structures-and-algorithms practice. | [Live demo](https://praharaj-sheet.vercel.app/) |
-| **Appwrite Keeper** | A project exploring application development with Appwrite. | [Repository](https://github.com/praharaj03/appwrite-keeper) |
+| **MetaMart** | Full-stack e-commerce platform with product discovery, cart, wishlist, Stripe checkout, inventory management and order tracking. | [Live demo](https://meta-mart-sable.vercel.app/) · [Source code](https://github.com/praharaj03/Meta-Mart) |
+| **PDrive** | Cloud file manager with private file storage, uploads, downloads, sharing and account-based storage quotas. | [Live demo](https://pdrive-six.vercel.app/) |
+| **PrepWise** | AI-powered mock interview platform with adaptive questions, voice and text practice, transcripts and personalized feedback. | [Live demo](https://prepwise-tau-pearl.vercel.app/) · [Source code](https://github.com/praharaj03/Prepwise) |
+| **DSA Tracker** | Personalized DSA practice workspace featuring 375 questions across 16 topics, progress tracking, streaks and cloud synchronization. | [Live demo](https://praharaj-sheet.vercel.app/) · [Source code](https://github.com/praharaj03/DSA-Sheet) |
+| **HomeTheater** | Real-time watch-party platform with synchronized media playback, shared rooms, live chat and host controls using Socket.IO. | [Live demo](https://hometheter.vercel.app/) · [Source code](https://github.com/praharaj03/Hometheter) |
+| **Pitchify** | Startup pitch directory for sharing ideas, discovering founders and exploring pitches by category, built with Next.js, Auth.js and Sanity. | [Live demo](https://pitchify-one.vercel.app/) |
+| **Praharaj Blog** | Full-stack publishing platform with an admin editor, article discovery, comments, likes, reviews and SEO-friendly pages. | [Live demo](https://blog-praharaj25.vercel.app/) |
+| **Vibora** | Social media platform with personalized feeds, multimedia posts, profiles, follows, comments, likes, bookmarks and sharing. | [Live demo](https://vibora-sigma.vercel.app/) |
 
 ## Technical Skills
 
