@@ -48,7 +48,7 @@ Git · GitHub · Vercel · Clerk · Stripe
 
 <div align="center">
 
-<img src="./assets/github-analytics.svg" width="95%" alt="GitHub activity analytics"/>
+<img src="./assets/github-analytics.svg?v=7" width="95%" alt="GitHub activity analytics"/>
 
 </div>
 
