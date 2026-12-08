@@ -3,12 +3,16 @@ name: Refresh GitHub Profile Assets
 on:
   push:
     branches: [main]
-    paths-ignore:
-      - "assets/github-analytics.svg"
-      - "assets/github-contribution-grid-snake.svg"
+    paths:
+      - "scripts/profile_analytics.py"
+      - ".github/workflows/profile-assets.yml"
   schedule:
     - cron: "17 0 * * *"
   workflow_dispatch:
+
+concurrency:
+  group: profile-assets-main
+  cancel-in-progress: false
 
 permissions:
   contents: write
@@ -19,6 +23,9 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
 
       - name: Generate GitHub analytics
         env:
@@ -57,4 +64,17 @@ jobs:
           git add assets/github-analytics.svg assets/github-contribution-grid-snake.svg
           git diff --cached --quiet && exit 0
           git commit -m "chore(profile): refresh GitHub assets [skip ci]"
-          git push
+          for attempt in 1 2 3 4 5; do
+            git fetch origin main
+            if ! git rebase origin/main; then
+              git rebase --abort
+              echo "::error::Could not safely rebase generated assets."
+              exit 1
+            fi
+            if git push origin HEAD:main; then
+              exit 0
+            fi
+            sleep $((attempt * 2))
+          done
+          echo "::error::Unable to push generated assets after retries."
+          exit 1
