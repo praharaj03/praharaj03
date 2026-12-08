@@ -23,6 +23,8 @@ I'm a Computer Science and Engineering student interested in building useful sof
 - **Interested in:** Software engineering, practical AI applications, and system design fundamentals
 - **Portfolio:** [praharaj.devs.li](https://praharaj.devs.li/)
 
+<div align="center"><img src="./assets/signal-divider.svg" width="95%" alt=""/></div>
+
 ## Featured Projects
 
 <div align="center">
@@ -65,6 +67,12 @@ I'm a Computer Science and Engineering student interested in building useful sof
 
 <div align="center">
 
+<img src="./assets/animated-toolkit.svg" width="95%" alt="Animated core development toolkit"/>
+
+</div>
+
+<div align="center">
+
 <img src="./assets/core-toolkit.svg" width="95%" alt="Animated core development toolkit"/>
 
 </div>
@@ -81,6 +89,12 @@ Node.js · Express.js · REST APIs · MongoDB · MySQL · Appwrite
 **Tools and platforms**  
 Git · GitHub · Vercel · Clerk · Stripe
 
+<div align="center">
+
+<img src="./assets/development-flow.svg" width="95%" alt="Development workflow: design, code, test, deploy, iterate"/>
+
+</div>
+
 ## GitHub Activity
 
 <div align="center">
@@ -94,6 +108,8 @@ Git · GitHub · Vercel · Clerk · Stripe
 <img src="./assets/github-contribution-grid-snake.svg?v=6" width="95%" alt="Contribution activity animation"/>
 
 </div>
+
+<div align="center"><img src="./assets/signal-divider.svg" width="95%" alt=""/></div>
 
 ## Contact
 
